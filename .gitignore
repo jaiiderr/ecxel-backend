@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+env/
+
+# Configs de entorno
+.env
+
+# Otros archivos
+*.sqlite3
+*.log
